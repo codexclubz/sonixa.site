@@ -1,21 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sonixa | Next-Gen Discord Music Bot</title>
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Sonixa is the next-generation Discord music bot built for speed, quality, and simplicity. Supports Spotify, YouTube, SoundCloud, Audio Filters, and more.">
-  <meta name="keywords" content="Discord Bot, Music Bot, Sonixa, Spotify Discord Bot, Discord Music, Discord Lavalink, Free Discord Bot">
+  <meta name="description"
+    content="Sonixa is the next-generation Discord music bot built for speed, quality, and simplicity. Supports Spotify, YouTube, SoundCloud, Audio Filters, and more.">
+  <meta name="keywords"
+    content="Discord Bot, Music Bot, Sonixa, Spotify Discord Bot, Discord Music, Discord Lavalink, Free Discord Bot">
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- Loading Screen Overlay -->
@@ -23,7 +29,8 @@
     <div class="loader-content">
       <div class="loader-logo">
         <div class="logo-ring"></div>
-        <img src="https://cdn.discordapp.com/attachments/1518862394472927372/1521716948633653339/file_00000000668071fd99d45397067b3e97.png?ex=6a4fbc18&is=6a4e6a98&hm=f3e73bf6cf7beb5a444d6a365f86002f967d4c5eb7d240b84e307e9d2fd2109e&" alt="Sonixa PFP" class="loader-avatar">
+        <img src="https://cdn.discordapp.com/avatars/1420585220134146088/381f38c8f0405baf20442480e51539bf.png?size=1024"
+          alt="Sonixa PFP" class="loader-avatar">
       </div>
       <div class="loader-bar-container">
         <div class="loader-bar"></div>
@@ -41,24 +48,26 @@
   <header class="navbar">
     <div class="navbar-container">
       <a href="#/home" class="nav-logo">
-        <img src="https://cdn.discordapp.com/attachments/1518862394472927372/1521716948633653339/file_00000000668071fd99d45397067b3e97.png?ex=6a4fbc18&is=6a4e6a98&hm=f3e73bf6cf7beb5a444d6a365f86002f967d4c5eb7d240b84e307e9d2fd2109e&" alt="Sonixa Logo" class="logo-img">
+        <img src="https://cdn.discordapp.com/avatars/1420585220134146088/381f38c8f0405baf20442480e51539bf.png?size=1024"
+          alt="Sonixa Logo" class="logo-img">
         <span class="logo-text">Sonixa</span>
       </a>
 
       <!-- Desktop Navigation List (10 Links) -->
       <nav class="nav-menu" id="nav-menu">
         <a href="#/home" class="nav-link active" data-page="home"><i class="fa-solid fa-house"></i> Home</a>
-        <a href="#/features" class="nav-link" data-page="features"><i class="fa-solid fa-wand-magic-sparkles"></i> Features</a>
+        <a href="#/features" class="nav-link" data-page="features"><i class="fa-solid fa-wand-magic-sparkles"></i>
+          Features</a>
         <a href="#/premium" class="nav-link" data-page="premium"><i class="fa-solid fa-gem"></i> Premium</a>
         <a href="#/commands" class="nav-link" data-page="commands"><i class="fa-solid fa-terminal"></i> Commands</a>
         <a href="#/status" class="nav-link" data-page="status"><i class="fa-solid fa-heart-pulse"></i> Status</a>
-        <a href="#/statistics" class="nav-link" data-page="statistics"><i class="fa-solid fa-chart-simple"></i> Statistics</a>
+        <a href="#/statistics" class="nav-link" data-page="statistics"><i class="fa-solid fa-chart-simple"></i>
+          Statistics</a>
         <a href="#/dashboard" class="nav-link" data-page="dashboard"><i class="fa-solid fa-sliders"></i> Dashboard</a>
         <a href="#/support" class="nav-link" data-page="support"><i class="fa-solid fa-headset"></i> Support</a>
-        
+
         <div class="nav-actions">
           <a href="#/invite" class="nav-btn-invite" data-page="invite"><i class="fa-solid fa-plus"></i> Invite</a>
-          <a href="#/login" class="nav-btn-login" id="nav-login-btn" data-page="login"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
         </div>
       </nav>
 
@@ -81,7 +90,9 @@
     <section id="page-home" class="page-view active">
       <div class="hero-container">
         <div class="hero-avatar-wrapper">
-          <img src="https://cdn.discordapp.com/attachments/1518862394472927372/1521716948633653339/file_00000000668071fd99d45397067b3e97.png?ex=6a4fbc18&is=6a4e6a98&hm=f3e73bf6cf7beb5a444d6a365f86002f967d4c5eb7d240b84e307e9d2fd2109e&" alt="Sonixa Avatar" class="hero-avatar animate-float">
+          <img
+            src="https://cdn.discordapp.com/avatars/1420585220134146088/381f38c8f0405baf20442480e51539bf.png?size=1024"
+            alt="Sonixa Avatar" class="hero-avatar animate-float">
           <div class="hero-avatar-glow"></div>
         </div>
         <h1 class="hero-title">Meet <span class="glowing-text">Sonixa</span></h1>
@@ -98,7 +109,8 @@
     <section id="page-features" class="page-view">
       <div class="section-header">
         <h2 class="section-title">Why Choose <span class="glowing-text">Sonixa</span>?</h2>
-        <p class="section-subtitle">Loaded with premium features for the ultimate music listening experience in Discord.</p>
+        <p class="section-subtitle">Loaded with premium features for the ultimate music listening experience in Discord.
+        </p>
       </div>
       <div class="features-grid">
         <!-- 20+ Premium Features Grid -->
@@ -190,7 +202,8 @@
         <div class="feature-card">
           <div class="feature-icon-wrapper"><i class="fa-solid fa-hashtag"></i></div>
           <h3 class="feature-title">Prefix Commands</h3>
-          <p class="feature-desc">Support for customizable classic text prefix commands for old-school server layouts.</p>
+          <p class="feature-desc">Support for customizable classic text prefix commands for old-school server layouts.
+          </p>
         </div>
         <div class="feature-card">
           <div class="feature-icon-wrapper"><i class="fa-solid fa-crown"></i></div>
@@ -209,7 +222,8 @@
     <section id="page-premium" class="page-view">
       <div class="section-header">
         <h2 class="section-title">Unlock <span class="glowing-text">Sonixa Premium</span></h2>
-        <p class="section-subtitle">Support development and get premium audio quality, extra features, and 24/7 channels.</p>
+        <p class="section-subtitle">Support development and get premium audio quality, extra features, and 24/7
+          channels.</p>
       </div>
       <div class="pricing-container">
         <!-- Pricing Card 1 -->
@@ -225,7 +239,8 @@
             <li><i class="fa-solid fa-circle-xmark disabled-icon"></i> 24/7 Music Channel</li>
             <li><i class="fa-solid fa-circle-xmark disabled-icon"></i> Customized Bot Name/Avatar</li>
           </ul>
-          <button class="btn btn-outline btn-block btn-buy" data-plan="1 Month"><i class="fa-solid fa-gem"></i> Choose Starter</button>
+          <button class="btn btn-outline btn-block btn-buy" data-plan="1 Month"><i class="fa-solid fa-gem"></i> Choose
+            Starter</button>
         </div>
 
         <!-- Pricing Card 2 (Popular) -->
@@ -242,7 +257,8 @@
             <li><i class="fa-solid fa-circle-check"></i> 24/7 Music Channel (1 Server)</li>
             <li><i class="fa-solid fa-circle-xmark disabled-icon"></i> Customized Bot Name/Avatar</li>
           </ul>
-          <button class="btn btn-primary btn-block btn-glow btn-buy" data-plan="4 Months"><i class="fa-solid fa-gem"></i> Choose Quarterly</button>
+          <button class="btn btn-primary btn-block btn-glow btn-buy" data-plan="4 Months"><i
+              class="fa-solid fa-gem"></i> Choose Quarterly</button>
         </div>
 
         <!-- Pricing Card 3 -->
@@ -258,7 +274,8 @@
             <li><i class="fa-solid fa-circle-check"></i> 24/7 Music Channel (1 Server)</li>
             <li><i class="fa-solid fa-circle-xmark disabled-icon"></i> Customized Bot Name/Avatar</li>
           </ul>
-          <button class="btn btn-outline btn-block btn-buy" data-plan="2 Months"><i class="fa-solid fa-gem"></i> Choose Duo</button>
+          <button class="btn btn-outline btn-block btn-buy" data-plan="2 Months"><i class="fa-solid fa-gem"></i> Choose
+            Duo</button>
         </div>
 
         <!-- Pricing Card 4 -->
@@ -274,7 +291,8 @@
             <li><i class="fa-solid fa-circle-check"></i> 24/7 Music Channel (3 Servers)</li>
             <li><i class="fa-solid fa-circle-check"></i> Custom Name / Avatar Bot API</li>
           </ul>
-          <button class="btn btn-outline btn-block btn-buy" data-plan="Lifetime"><i class="fa-solid fa-gem"></i> Choose Lifetime</button>
+          <button class="btn btn-outline btn-block btn-buy" data-plan="Lifetime"><i class="fa-solid fa-gem"></i> Choose
+            Lifetime</button>
         </div>
       </div>
     </section>
@@ -389,7 +407,8 @@
     <section id="page-statistics" class="page-view">
       <div class="section-header">
         <h2 class="section-title">Live <span class="glowing-text">Bot Statistics</span></h2>
-        <p class="section-subtitle">Real-time usage metrics and active connection count directly from Sonixa process.</p>
+        <p class="section-subtitle">Real-time usage metrics and active connection count directly from Sonixa process.
+        </p>
       </div>
 
       <!-- Stats Numbers Grid -->
@@ -490,62 +509,134 @@
       </div>
 
       <div class="dashboard-grid">
-        <!-- Left Side: Bot Config Card -->
-        <div class="dashboard-left glass-panel">
-          <h3 class="dash-title"><i class="fa-solid fa-circle-info"></i> Bot Information</h3>
-          <div class="bot-info-details">
-            <div class="info-row">
-              <span class="info-lbl">Bot Name:</span>
-              <span class="info-val">Sonixa ♪</span>
-            </div>
-            <div class="info-row">
-              <span class="info-lbl">Current Version:</span>
-              <span class="info-val v-tag">v3.4.2-Stable</span>
-            </div>
-            <div class="info-row">
-              <span class="info-lbl">Library:</span>
-              <span class="info-val">Discord.js v14.15</span>
-            </div>
-            <div class="info-row">
-              <span class="info-lbl">Lavalink Node:</span>
-              <span class="info-val color-green">Node-US-East (Connected)</span>
+        <!-- Left Side: Bot Information & Quick Actions -->
+        <div class="dashboard-left" style="display: flex; flex-direction: column; gap: 24px;">
+          <div class="glass-panel">
+            <h3 class="dash-title"><i class="fa-solid fa-circle-info"></i> Bot Information</h3>
+            <div class="bot-info-details">
+              <div class="info-row">
+                <span class="info-lbl">Bot Name:</span>
+                <span class="info-val">Sonixa ♪</span>
+              </div>
+              <div class="info-row">
+                <span class="info-lbl">Current Version:</span>
+                <span class="info-val v-tag">v3.4.2-Stable</span>
+              </div>
+              <div class="info-row">
+                <span class="info-lbl">Library:</span>
+                <span class="info-val">Discord.js v14.15</span>
+              </div>
+              <div class="info-row">
+                <span class="info-lbl">Lavalink Node:</span>
+                <span class="info-val color-green">Node-US-East (Connected)</span>
+              </div>
             </div>
           </div>
 
-          <h3 class="dash-title" style="margin-top: 2rem;"><i class="fa-solid fa-link"></i> Quick Utility Actions</h3>
-          <div class="quick-links-grid">
-            <a href="#/invite" class="quick-link-btn"><i class="fa-solid fa-plus"></i> Invite Guild</a>
-            <a href="#/support" class="quick-link-btn"><i class="fa-solid fa-headset"></i> Support Server</a>
-            <a href="#/commands" class="quick-link-btn"><i class="fa-solid fa-terminal"></i> Command List</a>
-            <button class="quick-link-btn" id="btn-reboot-mock"><i class="fa-solid fa-rotate-right"></i> Refresh Stats</button>
+          <div class="glass-panel">
+            <h3 class="dash-title"><i class="fa-solid fa-link"></i> Quick Utility Actions</h3>
+            <div class="quick-links-grid">
+              <a href="#/invite" class="quick-link-btn"><i class="fa-solid fa-plus"></i> Invite Guild</a>
+              <a href="#/support" class="quick-link-btn"><i class="fa-solid fa-headset"></i> Support Server</a>
+              <a href="#/commands" class="quick-link-btn"><i class="fa-solid fa-terminal"></i> Command List</a>
+              <button class="quick-link-btn" id="btn-reboot-mock"><i class="fa-solid fa-rotate-right"></i> Refresh
+                Stats</button>
+            </div>
           </div>
         </div>
 
-        <!-- Right Side: Changelog and Updates -->
-        <div class="dashboard-right glass-panel">
-          <h3 class="dash-title"><i class="fa-solid fa-newspaper"></i> Latest Updates & Changelog</h3>
-          <div class="changelog-container">
-            <div class="changelog-item">
-              <div class="changelog-header">
-                <span class="changelog-ver">v3.4.2 Changelog</span>
-                <span class="changelog-date">July 2026</span>
+        <!-- Right Side: Server Configuration & Active Servers -->
+        <div class="dashboard-right" style="display: flex; flex-direction: column; gap: 24px;">
+          <div class="glass-panel">
+            <h3 class="dash-title"><i class="fa-solid fa-server"></i> Active Servers Managed</h3>
+            <div class="profile-servers">
+              <div class="server-item">
+                <div class="server-details">
+                  <div class="server-icon-mock">RG</div>
+                  <span>ROMEO GAMER</span>
+                </div>
+                <button class="btn btn-primary btn-sm"><i class="fa-solid fa-sliders"></i> Configure</button>
               </div>
-              <ul class="changelog-list">
-                <li>Added experimental Apple Music playlists sync endpoint.</li>
-                <li>Fixed queue memory leak on empty voice channels.</li>
-                <li>Optimized websocket ping rate limits.</li>
-              </ul>
-            </div>
-            <div class="changelog-item">
-              <div class="changelog-header">
-                <span class="changelog-ver">v3.4.0 Release</span>
-                <span class="changelog-date">June 2026</span>
+              <div class="server-item">
+                <div class="server-details">
+                  <div class="server-icon-mock">CZ</div>
+                  <span>𝐂hill 𝐙one™</span>
+                </div>
+                <button class="btn btn-primary btn-sm"><i class="fa-solid fa-sliders"></i> Configure</button>
               </div>
-              <ul class="changelog-list">
-                <li>Switched sound backend to Lavalink client v4.</li>
-                <li>Integrated brand new `/filter` effects suite (Vaporwave, 8D, Bassboost).</li>
-              </ul>
+              <div class="server-item">
+                <div class="server-details">
+                  <div class="server-icon-mock">UB</div>
+                  <span>The Unbeatables™</span>
+                </div>
+                <button class="btn btn-primary btn-sm"><i class="fa-solid fa-sliders"></i> Configure</button>
+              </div>
             </div>
+          </div>
+
+          <div class="glass-panel">
+            <h3 class="dash-title"><i class="fa-solid fa-gear"></i> Server Music Settings</h3>
+            <div class="profile-config">
+              <div class="config-field">
+                <label for="config-prefix">Command Prefix</label>
+                <input type="text" id="config-prefix" value="!" class="config-input">
+              </div>
+              <div class="config-field">
+                <label for="config-vol">Default Playback Volume</label>
+                <input type="range" id="config-vol" min="0" max="150" value="75" class="config-slider">
+                <span class="slider-val" id="vol-slider-val">75%</span>
+              </div>
+              <div class="config-toggle-row">
+                <div class="toggle-info">
+                  <span>DJ-Only Control Mode</span>
+                  <p>Only users with DJ role can skip/play music</p>
+                </div>
+                <label class="switch">
+                  <input type="checkbox" checked>
+                  <span class="slider-round"></span>
+                </label>
+              </div>
+              <div class="config-toggle-row">
+                <div class="toggle-info">
+                  <span>24/7 Channel Mode</span>
+                  <p>Keep Sonixa in voice channels permanently</p>
+                </div>
+                <label class="switch">
+                  <input type="checkbox">
+                  <span class="slider-round"></span>
+                </label>
+              </div>
+              <button class="btn btn-primary btn-block btn-glow" id="btn-save-settings"><i class="fa-solid fa-save"></i>
+                Save Configuration</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Changelog Section (Full Width Below) -->
+      <div class="glass-panel" style="margin-top: 30px;">
+        <h3 class="dash-title"><i class="fa-solid fa-newspaper"></i> Latest Updates & Changelog</h3>
+        <div class="changelog-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
+          <div class="changelog-item">
+            <div class="changelog-header">
+              <span class="changelog-ver">v3.4.2 Changelog</span>
+              <span class="changelog-date">July 2026</span>
+            </div>
+            <ul class="changelog-list">
+              <li>Added experimental Apple Music playlists sync endpoint.</li>
+              <li>Fixed queue memory leak on empty voice channels.</li>
+              <li>Optimized websocket ping rate limits.</li>
+            </ul>
+          </div>
+          <div class="changelog-item">
+            <div class="changelog-header">
+              <span class="changelog-ver">v3.4.0 Release</span>
+              <span class="changelog-date">June 2026</span>
+            </div>
+            <ul class="changelog-list">
+              <li>Switched sound backend to Lavalink client v4.</li>
+              <li>Integrated brand new `/filter` effects suite (Vaporwave, 8D, Bassboost).</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -555,7 +646,9 @@
     <section id="page-invite" class="page-view">
       <div class="invite-container glass-panel">
         <div class="invite-header">
-          <img src="https://cdn.discordapp.com/attachments/1518862394472927372/1521716948633653339/file_00000000668071fd99d45397067b3e97.png?ex=6a4fbc18&is=6a4e6a98&hm=f3e73bf6cf7beb5a444d6a365f86002f967d4c5eb7d240b84e307e9d2fd2109e&" alt="Sonixa Avatar" class="invite-avatar">
+          <img
+            src="https://cdn.discordapp.com/avatars/1420585220134146088/381f38c8f0405baf20442480e51539bf.png?size=1024"
+            alt="Sonixa Avatar" class="invite-avatar">
           <h2 class="invite-title">Add <span class="glowing-text">Sonixa</span> to your server</h2>
           <p class="invite-desc">Invite Sonixa to start playing high-quality ad-free music today!</p>
         </div>
@@ -563,15 +656,21 @@
         <div class="permissions-card">
           <h3 class="permissions-title"><i class="fa-solid fa-shield-halved"></i> Required Permissions</h3>
           <ul class="permissions-list">
-            <li><i class="fa-solid fa-circle-check"></i> <strong>Read Messages / View Channels</strong> (Needed to read user text commands)</li>
-            <li><i class="fa-solid fa-circle-check"></i> <strong>Send Messages / Embed Links</strong> (Required to send queue lists and cards)</li>
-            <li><i class="fa-solid fa-circle-check"></i> <strong>Connect / Speak</strong> (Required to stream audio into voice channels)</li>
-            <li><i class="fa-solid fa-circle-check"></i> <strong>Use Voice Activity</strong> (Required for automatic sound queueing)</li>
+            <li><i class="fa-solid fa-circle-check"></i> <strong>Read Messages / View Channels</strong> (Needed to read
+              user text commands)</li>
+            <li><i class="fa-solid fa-circle-check"></i> <strong>Send Messages / Embed Links</strong> (Required to send
+              queue lists and cards)</li>
+            <li><i class="fa-solid fa-circle-check"></i> <strong>Connect / Speak</strong> (Required to stream audio into
+              voice channels)</li>
+            <li><i class="fa-solid fa-circle-check"></i> <strong>Use Voice Activity</strong> (Required for automatic
+              sound queueing)</li>
           </ul>
         </div>
 
         <div class="invite-action-buttons">
-          <a href="https://discord.com/oauth2/authorize?client_id=1440076155871957112&scope=bot%20applications.commands&permissions=3233856" target="_blank" class="btn btn-primary btn-glow btn-lg"><i class="fa-solid fa-circle-plus"></i> Authorize Invite Bot</a>
+          <a href="https://discordapp.com/oauth2/authorize?client_id=1420585220134146088" target="_blank"
+            class="btn btn-primary btn-glow btn-lg"><i class="fa-solid fa-circle-plus"></i> Authorize
+            Invite Bot</a>
         </div>
       </div>
     </section>
@@ -587,125 +686,40 @@
         <div class="support-card glass-panel">
           <div class="support-icon"><i class="fa-brands fa-discord"></i></div>
           <h3 class="support-card-title">Discord Support Server</h3>
-          <p class="support-card-desc">Join our official community, chat with developers, and get real-time assistance.</p>
-          <a href="https://discord.gg/sonixa" target="_blank" class="btn btn-outline btn-block"><i class="fa-solid fa-comments"></i> Join Server</a>
+          <p class="support-card-desc">Join our official community, chat with developers, and get real-time assistance.
+          </p>
+          <a href="https://discord.gg/Q9NeW5HEcr" target="_blank" class="btn btn-outline btn-block"><i
+              class="fa-solid fa-comments"></i> Join Server</a>
         </div>
 
         <div class="support-card glass-panel">
           <div class="support-icon"><i class="fa-solid fa-book"></i></div>
           <h3 class="support-card-title">Documentation</h3>
           <p class="support-card-desc">Read our detailed installation, setup, commands, and self-hosting manuals.</p>
-          <button class="btn btn-outline btn-block" id="btn-docs-mock"><i class="fa-solid fa-book-open"></i> Read Docs</button>
+          <button class="btn btn-outline btn-block" id="btn-docs-mock"><i class="fa-solid fa-book-open"></i> Read
+            Docs</button>
         </div>
 
         <div class="support-card glass-panel">
           <div class="support-icon"><i class="fa-brands fa-github"></i></div>
           <h3 class="support-card-title">GitHub Repository</h3>
           <p class="support-card-desc">View code, submit bug reports, track development, and contribute open source.</p>
-          <a href="https://github.com/sonixabot" target="_blank" class="btn btn-outline btn-block"><i class="fa-brands fa-github"></i> Browse Code</a>
+          <a href="https://github.com/sonixabot" target="_blank" class="btn btn-outline btn-block"><i
+              class="fa-brands fa-github"></i> Browse Code</a>
         </div>
 
         <div class="support-card glass-panel">
           <div class="support-icon"><i class="fa-solid fa-envelope"></i></div>
           <h3 class="support-card-title">Contact Us</h3>
-          <p class="support-card-desc">Send us partnerships, sponsorship inquiries, or report account billing issues.</p>
-          <a href="mailto:support@sonixa.bot" class="btn btn-outline btn-block"><i class="fa-solid fa-envelope"></i> Email Support</a>
+          <p class="support-card-desc">Send us partnerships, sponsorship inquiries, or report account billing issues.
+          </p>
+          <a href="mailto:support@sonixa.bot" class="btn btn-outline btn-block"><i class="fa-solid fa-envelope"></i>
+            Email Support</a>
         </div>
       </div>
     </section>
 
-    <!-- PAGE 10: LOGIN -->
-    <section id="page-login" class="page-view">
-      <!-- We will present a futuristic login box, which toggles to a logged-in user profile inside the client on click -->
-      <div class="login-wrapper" id="login-form-container">
-        <div class="login-box glass-panel">
-          <div class="login-logo-wrapper">
-            <img src="https://cdn.discordapp.com/attachments/1518862394472927372/1521716948633653339/file_00000000668071fd99d45397067b3e97.png?ex=6a4fbc18&is=6a4e6a98&hm=f3e73bf6cf7beb5a444d6a365f86002f967d4c5eb7d240b84e307e9d2fd2109e&" alt="Sonixa Logo" class="login-avatar animate-pulse-glow">
-          </div>
-          <h2 class="login-title">Control Portal login</h2>
-          <p class="login-desc">Sign in with your Discord account to manage servers, custom prefixes, and active queues.</p>
-          
-          <button class="btn btn-primary btn-block btn-glow" id="btn-discord-login"><i class="fa-brands fa-discord"></i> Login with Discord</button>
-        </div>
-      </div>
 
-      <!-- Logged-in profile panel (hidden until user clicks login) -->
-      <div class="login-profile-container glass-panel hidden" id="login-profile-panel">
-        <div class="profile-header-row">
-          <div class="profile-user-info">
-            <img src="https://cdn.discordapp.com/attachments/1518862394472927372/1521716948633653339/file_00000000668071fd99d45397067b3e97.png?ex=6a4fbc18&is=6a4e6a98&hm=f3e73bf6cf7beb5a444d6a365f86002f967d4c5eb7d240b84e307e9d2fd2109e&" alt="User Avatar" class="profile-avatar">
-            <div>
-              <h3 class="profile-name">DevCommander#1337</h3>
-              <span class="badge badge-premium"><i class="fa-solid fa-gem"></i> Premium Member</span>
-            </div>
-          </div>
-          <button class="btn btn-outline btn-sm" id="btn-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
-        </div>
-
-        <div class="profile-body-grid">
-          <!-- Server list -->
-          <div class="profile-servers">
-            <h4 class="profile-title-small"><i class="fa-solid fa-server"></i> Active Servers Managed</h4>
-            <div class="server-item">
-              <div class="server-details">
-                <div class="server-icon-mock">RG</div>
-                <span>ROMEO GAMER</span>
-              </div>
-              <button class="btn btn-primary btn-sm"><i class="fa-solid fa-sliders"></i> Configure</button>
-            </div>
-            <div class="server-item">
-              <div class="server-details">
-                <div class="server-icon-mock">CZ</div>
-                <span>𝐂hill 𝐙one™</span>
-              </div>
-              <button class="btn btn-primary btn-sm"><i class="fa-solid fa-sliders"></i> Configure</button>
-            </div>
-            <div class="server-item">
-              <div class="server-details">
-                <div class="server-icon-mock">UB</div>
-                <span>The Unbeatables™</span>
-              </div>
-              <button class="btn btn-primary btn-sm"><i class="fa-solid fa-sliders"></i> Configure</button>
-            </div>
-          </div>
-
-          <!-- Configuration parameters -->
-          <div class="profile-config glass-panel">
-            <h4 class="profile-title-small"><i class="fa-solid fa-gear"></i> Server Music Settings</h4>
-            <div class="config-field">
-              <label for="config-prefix">Command Prefix</label>
-              <input type="text" id="config-prefix" value="!" class="config-input">
-            </div>
-            <div class="config-field">
-              <label for="config-vol">Default Playback Volume</label>
-              <input type="range" id="config-vol" min="0" max="150" value="75" class="config-slider">
-              <span class="slider-val" id="vol-slider-val">75%</span>
-            </div>
-            <div class="config-toggle-row">
-              <div class="toggle-info">
-                <span>DJ-Only Control Mode</span>
-                <p>Only users with DJ role can skip/play music</p>
-              </div>
-              <label class="switch">
-                <input type="checkbox" checked>
-                <span class="slider-round"></span>
-              </label>
-            </div>
-            <div class="config-toggle-row">
-              <div class="toggle-info">
-                <span>24/7 Channel Mode</span>
-                <p>Keep Sonixa in voice channels permanently</p>
-              </div>
-              <label class="switch">
-                <input type="checkbox">
-                <span class="slider-round"></span>
-              </label>
-            </div>
-            <button class="btn btn-primary btn-block btn-glow" id="btn-save-settings"><i class="fa-solid fa-save"></i> Save Configuration</button>
-          </div>
-        </div>
-      </div>
-    </section>
 
   </main>
 
@@ -728,4 +742,5 @@
   <!-- Scripts -->
   <script src="app.js"></script>
 </body>
+
 </html>

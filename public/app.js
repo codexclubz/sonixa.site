@@ -12,7 +12,7 @@ const COMMAND_DATABASE = [
   { name: 'nowplaying', cat: 'music', desc: 'Displays detailed album cover and progress bar for the active track.', syntax: '/nowplaying' },
   { name: 'skip', cat: 'music', desc: 'Skips the active song and plays the next item in the queue.', syntax: '/skip' },
   { name: 'voteskip', cat: 'music', desc: 'Starts a vote to skip the track. Requires 50% approval from active listeners.', syntax: '/voteskip' },
-  
+
   // Queue Category
   { name: 'queue', cat: 'queue', desc: 'Displays the full list of upcoming tracks, who requested them, and total length.', syntax: '/queue' },
   { name: 'clear', cat: 'queue', desc: 'Removes all tracks in the queue list except the playing track.', syntax: '/clear' },
@@ -57,7 +57,7 @@ window.addEventListener('DOMContentLoaded', () => {
   // Navigation hamburger controller
   const hamburger = document.getElementById('hamburger');
   const navMenu = document.getElementById('nav-menu');
-  
+
   if (hamburger && navMenu) {
     hamburger.addEventListener('click', () => {
       hamburger.classList.toggle('active');
@@ -85,7 +85,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
   // Init page router
   initRouter();
-  
+
   // Init floating particle canvas
   initParticles();
 
@@ -93,8 +93,8 @@ window.addEventListener('DOMContentLoaded', () => {
   renderCommands('all');
   initCommandsSearch();
 
-  // Login Portal simulation
-  initLoginMock();
+  // Dashboard settings initialization
+  initDashboardSettings();
 
   // Initial load delay loader simulation
   setTimeout(() => {
@@ -144,7 +144,7 @@ window.addEventListener('DOMContentLoaded', () => {
 function initRouter() {
   const handleRoute = () => {
     let hash = window.location.hash || '#/home';
-    
+
     // Clean hash formatting
     if (hash === '#') hash = '#/home';
     const pageId = hash.replace('#/', '');
@@ -263,7 +263,7 @@ async function fetchStats() {
   try {
     const res = await fetch('/api/stats');
     if (!res.ok) throw new Error('API server unreachable');
-    
+
     const data = await res.json();
     if (!data.success) return;
 
@@ -272,7 +272,7 @@ async function fetchStats() {
     animateCounter('stat-users', currentStats.userCount, data.userCount);
     animateCounter('stat-connections', currentStats.activeVoiceConnections, data.activeVoiceConnections);
     animateCounter('stat-commands', currentStats.totalCommands, data.totalCommands);
-    
+
     // Latency latency displays
     const latencyEl = document.getElementById('stat-ping');
     if (latencyEl) {
@@ -302,14 +302,14 @@ async function fetchStats() {
     const usersVal = 358139;
     const voiceVal = Math.floor(Math.random() * 4) + 12;
     const commandsVal = 48;
-    
+
     animateCounter('stat-servers', currentStats.guildCount, serversVal);
     animateCounter('stat-users', currentStats.userCount, usersVal);
     animateCounter('stat-connections', currentStats.activeVoiceConnections, voiceVal);
     animateCounter('stat-commands', currentStats.totalCommands, commandsVal);
 
     document.getElementById('stat-ping').innerText = `${Math.floor(Math.random() * 8) + 20} ms`;
-    
+
     // Simulate uptime
     const startDelta = Date.now() - 172800000; // 2 days ago
     let seconds = Math.floor((Date.now() - startDelta) / 1000);
@@ -344,11 +344,11 @@ function animateCounter(elementId, startVal, endVal) {
   const step = (now) => {
     const elapsed = now - startTime;
     const progress = Math.min(elapsed / duration, 1);
-    
+
     // Ease-out cubic curve
     const easeProgress = 1 - Math.pow(1 - progress, 3);
     const value = Math.floor(startVal + (endVal - startVal) * easeProgress);
-    
+
     el.innerText = formatNumber(value);
 
     if (progress < 1) {
@@ -369,15 +369,15 @@ function updateStatusIndicators(statusObj) {
   const mapIndicator = (key, indicatorId) => {
     const el = document.getElementById(indicatorId);
     if (!el) return;
-    
+
     const indicatorDot = el.querySelector('.status-indicator');
     const statusValText = el.querySelector('.status-value');
-    
+
     if (!indicatorDot || !statusValText) return;
 
     // Reset styles
     indicatorDot.className = 'status-indicator';
-    
+
     const val = statusObj[key] || "online";
     if (val === 'online') {
       indicatorDot.classList.add('online');
@@ -433,8 +433,8 @@ function renderCommands(categoryFilter, searchFilter = '') {
   // Filter db lists
   const filtered = COMMAND_DATABASE.filter(cmd => {
     const matchesCat = (categoryFilter === 'all' || cmd.cat === categoryFilter);
-    const matchesSearch = cmd.name.toLowerCase().includes(searchFilter.toLowerCase()) || 
-                          cmd.desc.toLowerCase().includes(searchFilter.toLowerCase());
+    const matchesSearch = cmd.name.toLowerCase().includes(searchFilter.toLowerCase()) ||
+      cmd.desc.toLowerCase().includes(searchFilter.toLowerCase());
     return matchesCat && matchesSearch;
   });
 
@@ -491,40 +491,9 @@ function initCommandsSearch() {
 }
 
 /* ==========================================
-   LOGIN PORTAL SIMULATION & PREMIUM CONFIGS
+   DASHBOARD SETTINGS & PREMIUM CONFIGS
    ========================================== */
-function initLoginMock() {
-  const loginBtn = document.getElementById('btn-discord-login');
-  const navLoginBtn = document.getElementById('nav-login-btn');
-  const loginForm = document.getElementById('login-form-container');
-  const profilePanel = document.getElementById('login-profile-panel');
-  const logoutBtn = document.getElementById('btn-logout');
-
-  // Trigger Mock Login State
-  const executeLogin = () => {
-    showToast('Connecting authorization keys...', 'fa-brands fa-discord');
-    
-    setTimeout(() => {
-      loginForm.classList.add('hidden');
-      profilePanel.classList.remove('hidden');
-      navLoginBtn.innerHTML = `<img src="https://cdn.discordapp.com/attachments/1518862394472927372/1521716948633653339/file_00000000668071fd99d45397067b3e97.png?ex=6a4fbc18&is=6a4e6a98&hm=f3e73bf6cf7beb5a444d6a365f86002f967d4c5eb7d240b84e307e9d2fd2109e&" style="width:20px;height:20px;border-radius:50%;"> Profile`;
-      showToast('Logged in as DevCommander#1337', 'fa-circle-check');
-    }, 1000);
-  };
-
-  const executeLogout = () => {
-    showToast('Clearing session credentials...', 'fa-right-from-bracket');
-    
-    setTimeout(() => {
-      profilePanel.classList.add('hidden');
-      loginForm.classList.remove('hidden');
-      navLoginBtn.innerHTML = `<i class="fa-solid fa-right-to-bracket"></i> Login`;
-    }, 800);
-  };
-
-  if (loginBtn) loginBtn.addEventListener('click', executeLogin);
-  if (logoutBtn) logoutBtn.addEventListener('click', executeLogout);
-
+function initDashboardSettings() {
   // Vol Slider Label Output update
   const slider = document.getElementById('config-vol');
   const sliderText = document.getElementById('vol-slider-val');
